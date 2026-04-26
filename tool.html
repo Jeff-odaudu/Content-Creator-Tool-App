@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Content Creator Toolkit</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: white;
+        text-align: center;
+        padding: 40px;
+      }
+
+      h1 {
+        margin-bottom: 20px;
+      }
+
+      input {
+        padding: 12px;
+        width: 300px;
+        border: none;
+        border-radius: 5px;
+      }
+
+      button {
+        padding: 12px 20px;
+        margin: 5px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        background: #22c55e;
+        color: white;
+        font-weight: bold;
+      }
+
+      button:hover {
+        background: #16a34a;
+      }
+
+      .box {
+        margin-top: 30px;
+        background: #1e293b;
+        padding: 20px;
+        text-align: left;
+        border-radius: 10px;
+        white-space: pre-wrap;
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>🎬 Content Creator Toolkit</h1>
+
+    <input type="text" id="topic" placeholder="Enter your topic..." />
+
+    <br /><br />
+
+    <button onclick="generate()">Generate Script</button>
+    <button onclick="generateAudio()">Convert to Voice</button>
+
+    <br /><br />
+
+    <a id="downloadLink" style="display: none" download="audio.mp3">
+      <button>Download Audio</button>
+    </a>
+
+    <br /><br />
+
+    <audio id="player" controls style="display: none"></audio>
+
+    <div class="box" id="output">Your script will appear here...</div>
+
+    <!-- LINK TO JS FILE -->
+    <script src="creator.js"></script>
+  </body>
+</html>
